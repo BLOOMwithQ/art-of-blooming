@@ -7,7 +7,7 @@ A two-page site for Netlify:
 | `/` (index.html) | Landing page: cover, what's inside, and the sign-up form |
 | `/read/` | The full guide, laid out for phones and desktop, ending on the book |
 
-Short links: `/guide` → the guide, `/book` → the Amazon listing.
+Live at **https://bloom-freeguide.netlify.app**. Short links: `/guide` → the guide, `/book` → the Amazon listing.
 
 ```
 index.html               landing page + sign-up
