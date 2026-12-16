@@ -280,3 +280,4 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   .cover .wrap { max-width: none; }
   .cover__text { max-width: 620px; justify-self: end; width: 100%; }
 }
+@media (max-width: 520px) { .masthead .label--hide-sm { display: none; } }
