@@ -364,3 +364,19 @@ a:focus-visible { outline: 2px solid var(--coral-ink); outline-offset: 3px; }
   .recap__kicker .rule { display: none; }
   .recap__have { font-size: 21px; }
 }
+
+/* ---------- One grid (Dec 16, alignment pass) ---------- */
+/* Two-column text: both columns start on the same line. */
+.body--cols > * + * { padding-top: 0; }
+@media (min-width: 900px) { .body--cols > * { padding-bottom: 16px; } }
+/* Every two-part row in the letter uses the same 1fr | 1fr grid as the text below it. */
+@media (min-width: 900px) {
+  .opening--with-photo { grid-template-columns: 1fr 1fr; column-gap: 64px; }
+  .letter-cont { grid-template-columns: 1fr 1fr; column-gap: 64px; }
+}
+.opening__photo { justify-self: end; width: 100%; max-width: 330px; }
+.opening__photo img { width: 100%; aspect-ratio: 330 / 422; }
+.letter-cont .letter-photo img { max-width: none; }
+/* Closing call to action */
+.book__soft { font-family: var(--display); font-style: italic; font-size: clamp(21px, 2.4vw, 24px); line-height: 1.3; color: var(--coral); }
+.book__copy i { font-style: italic; }
