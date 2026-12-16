@@ -346,10 +346,6 @@ body { font-size: 21px; }
 @media (max-width: 520px) { body { font-size: 20px; } .band__item { font-size: 16px; } }
 
 /* Every chapter ends the same way: plum Tiny Ritual strip + plum band. */
-.band__item--next { text-decoration: none; color: inherit; transition: background 0.2s ease; }
-.band__item--next:hover, .band__item--next:focus-visible { background: rgba(255, 138, 126, 0.08); color: inherit; }
-.band__item--next:focus-visible { outline: 2px solid var(--coral); outline-offset: -4px; }
-.band__item--next .label::after { content: " \2193"; }
 
 /* Before you go: one editorial passage instead of a numbered list. */
 .recap { padding: clamp(64px, 9vw, 112px) 0; text-align: center; }
